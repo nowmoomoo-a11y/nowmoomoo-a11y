@@ -11,30 +11,34 @@
   오늘은 별도의 파츠를 나누지 않고, 하나의 이미지에 뼈대만 추가하여 간단한 움직임을 구현해보았다.
 
 
-<img width="750" height="499" alt="7ck0ws" src="https://github.com/user-attachments/assets/36f33fb7-72d3-46b4-a94e-59afeae5a66d" />
+<img width="750" height="499" alt="7ck0ws" src="https://github.com/user-attachments/assets/9cd25f90-020b-492a-b75d-ca71c4425769" />
+
 
 원본 이미지이다.
 <br/> 
 
-<img width="1920" height="1080" alt="뼈대 나누기" src="https://github.com/user-attachments/assets/8aaf3c59-104d-498c-95f1-144bc98e4220" />
+<img width="1920" height="1080" alt="뼈대 나누기" src="https://github.com/user-attachments/assets/772c8fad-0d7d-4cce-a876-d6223676b8a3" />
 
 
 insperter에서 sprite editer를 열어서 이미지를 편집할 수 있다.<br/> <br/> 
 split edge를 눌러서 캐릭터 윤곽을 따고 create bone을 눌러서 뼈대를 만들어준다. <br/> 이 뼈대는 후에 component에서 각각 애니메이팅 파일로 나눠서 애니메이터에서 병합한다. 
 
-<img width="1920" height="1080" alt="애니메이션 만들기" src="https://github.com/user-attachments/assets/a3a0a5e9-7ada-4d79-965d-07581857e487" />
+<img width="1920" height="1080" alt="애니메이션 만들기" src="https://github.com/user-attachments/assets/9be0b704-2467-4889-9bb2-5af27bf57ce4" />
+
   편집한 이미지를 게임 오브젝트에 넣어주고, inspecter의 add component -> sprite skin을 눌러 뼈대 오브젝트들과 스프라이트 이미지를 연결한다. <br/> 나의 오브젝트 이름은 square이고, 자세히 보면 뼈대 bone1..4가 자식으로 생성된 것을 확인할 수 있다.
   <br/> 
   window -> animation을 눌러서 애니메이션 창을 열어주고, 애니메이션 파일을 생성한다. 원하는 뼈대를 선택한 다음, 좌측 위의 빨간색 원을 누르면 애니메이팅을 시작할 수 있다. 움직임은 마름모 모양으로 타임라인에 저장된다. 
 <br/> 
-<img width="1920" height="1080" alt="스크린샷(81)" src="https://github.com/user-attachments/assets/43348063-b6ed-4441-9fcc-a9ba33a4fb04" />
+<img width="1920" height="1080" alt="스크린샷(81)" src="https://github.com/user-attachments/assets/c4722150-158f-44c7-a268-9fc991267b3a" />
+
 
   저장된 애니메이션 파일을 프로젝트 창에서 확인할 수 있다.<br/> window-> animator 창을 켜서 애니메이션 레이어를 나누거나 이어준다.
   <br/> 이때 중요한 것은, project창에서 animation control을 생성하여 그것을 오브젝트의 애니메이터 컨트롤러로 삼아줘야 한다는 것이다.<br/><br/> *애니메이션 파일을 만들었다고 해서 애니메이션이 실행되는 것이 아니라, 컨트롤러를 지정하여 애니메이터에게 명령을 내려줘야 한다.*
 
 ## 결과
 <!-- 스크린샷, GIF, 커밋 링크 -->
-<img width="426" height="240" alt="moving" src="https://github.com/user-attachments/assets/5d501d33-ea00-4b33-a4da-bfe5f4b9e4f0" />
+<img width="426" height="240" alt="moving" src="https://github.com/user-attachments/assets/74b8ac6c-b11a-4182-b1bf-8d73f31ddb50" />
+
 <br/>
 
 
